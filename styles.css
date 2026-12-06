@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 30px 0;
+    background-color: #f5f5f5;
+}
+
+.schedule-app {
+    width: 500px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    background-color: #ffffff;
+}
+
+.app-header {
+    background-color: #303030;
+    color: white;
+    padding: 15px;
+}
+
+.app-header h1 {
+    font-size: 24px;
+}
+
+.section {
+    padding: 15px;
+    border-bottom: 1px dashed #a0a0a0;
+}
+
+.section h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.tab {
+    flex: 1;
+    height: 40px;
+    margin: 0 4px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #d0d0d0;
+    color: #333;
+    transition: background-color 0.2s;
+}
+
+.tab:hover {
+    background-color: #e0e0e0;
+}
+
+.tab.active {
+    background-color: #4086f0;
+    color: white;
+}
+
+/* Class list */
+#day-heading {
+    font-size: 18px;
+    margin: 10px 0 5px 0;
+}
+
+.class-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px dotted #a0a0a0;
+}
+
+.class-time {
+    width: 90px;
+    font-weight: bold;
+}
+
+.class-name {
+    flex: 1;
+}
+
+.class-room {
+    width: 90px;
+    color: #707070;
+}
+
+.btn-remove {
+    height: 30px;
+    margin-left: 8px;
+    padding: 0 8px;
+    border: none;
+    border-radius: 5px;
+    background-color: #d0d0d0;
+    cursor: pointer;
+}
+
+.btn-remove:hover {
+    background-color: #e09030;
+    color: white;
+}
+
+.no-classes {
+    padding: 10px 0;
+    color: #707070;
+    font-style: italic;
+}
+
+/* Form */
+.form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.form-row label {
+    width: 100px;
+}
+
+.form-row input,
+.form-row select {
+    flex: 1;
+    height: 35px;
+    padding: 5px;
+    font-size: 16px;
+    border: 1px solid #a0a0a0;
+    border-radius: 5px;
+}
+
+#message {
+    min-height: 20px;
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+#message.error {
+    color: #c62828;
+}
+
+#message.success {
+    color: #43a047;
+}
+
+.btn-add {
+    display: block;
+    margin: 0 auto;
+    height: 45px;
+    padding: 0 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-add:hover {
+    background-color: #43a047;
+}
+
+/* For smaller screens */
+@media (max-width: 480px) {
+    .schedule-app {
+        width: 95%;
+    }
+
+    .form-row label {
+        width: 80px;
+    }
+
+    .class-time,
+    .class-room {
+        width: 70px;
+    }
+}

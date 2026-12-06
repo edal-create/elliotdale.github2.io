@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Schedule Builder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="schedule-app">
+        <div class="app-header">
+            <h1>Class Schedule Builder</h1>
+        </div>
+
+       
+        <div class="section">
+            <h2>My Class Schedule</h2>
+
+          
+            <div class="tabs">
+                <button id="tab-Monday" class="tab" onclick="showDay('Monday')">Mon</button>
+                <button id="tab-Tuesday" class="tab" onclick="showDay('Tuesday')">Tue</button>
+                <button id="tab-Wednesday" class="tab" onclick="showDay('Wednesday')">Wed</button>
+                <button id="tab-Thursday" class="tab" onclick="showDay('Thursday')">Thu</button>
+                <button id="tab-Friday" class="tab" onclick="showDay('Friday')">Fri</button>
+            </div>
+
+           
+            <h3 id="day-heading">Monday</h3>
+            <div id="class-list"></div>
+        </div>
+
+
+        <div class="section">
+            <h2>Add a Class</h2>
+
+            <div class="form-row">
+                <label for="class-name">Class name:</label>
+                <input type="text" id="class-name">
+            </div>
+
+            <div class="form-row">
+                <label for="class-day">Day:</label>
+                <select id="class-day">
+                    <option>Monday</option>
+                    <option>Tuesday</option>
+                    <option>Wednesday</option>
+                    <option>Thursday</option>
+                    <option>Friday</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label for="class-time">Time:</label>
+                <select id="class-time">
+                    <option>8:00 AM</option>
+                    <option selected>9:00 AM</option>
+                    <option>10:00 AM</option>
+                    <option>11:00 AM</option>
+                    <option>12:00 PM</option>
+                    <option>1:00 PM</option>
+                    <option>2:00 PM</option>
+                    <option>3:00 PM</option>
+                    <option>4:00 PM</option>
+                    <option>5:00 PM</option>
+                    <option>6:00 PM</option>
+                </select>
+            </div>
+
+            <div class="form-row">
+                <label for="class-room">Room:</label>
+                <input type="text" id="class-room">
+            </div>
+
+            <div id="message"></div>
+
+            <button class="btn-add" onclick="addClass()">Add Class</button>
+        </div>
+    </div>
+    <script src="Schedule.js"></script>
+</body>
+</html>
